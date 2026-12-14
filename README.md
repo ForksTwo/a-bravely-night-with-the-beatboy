@@ -23,6 +23,12 @@ IT WAS A FANFIC. THAT I KEPT TO MYSELF. But first, let's add some context before
 
 When Bravely was found, users used an image of a younger Sven Lohmus in the early 90s with him singing into a microphone, which was found on his Facebook. He captioned that it was the Beatboy era, which was why users used the iconic black and white image for any revision of Bravely.
 
+<p align="center">
+  <img src="https://scontent.fakl2-1.fna.fbcdn.net/v/t39.30808-6/925927343_29819325117680479_8149015374235949518_n.avif?stp=dst-jpg_tt6&cstp=mx1300x972&ctp=s1300x972&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cf85f3&_nc_ohc=lkL0wlKfkn8Q7kNvwHr45Nu&_nc_oc=AdoktiGE-DkIlrbsPY6m9ew7-WLPwq8h-bH22jU-H6bHWPfv1ubgLJiuFdbbLnhmd8Q&_nc_zt=23&_nc_ht=scontent.fakl2-1.fna&_nc_gid=ixQukl4HXktCv5N-NuNVCA&_nc_ss=7b3a8&oh=00_AQVie8zWAbbEI6q6gJpCFiZyZTB2Ssse02xhoCXdbIOqsw&oe=6B264A51" alt="Alt text" width="400">
+  <br>
+  <em>Everyone in the lostwave community has at least seen this image.</em>
+</p>
+
 However, lostwavers were freaks back in the day (This was before "Ulterior Motives" was solved btw) and began to do hear me outs on him for his voice and how he looked, simping for him. And unfortunately, I became a victim of that and thought he was cute too.
 
 The biggest freaks were under the comments section of Sven's other song B.Boy Rap and r/lostwavecirclejerk. Here are some screenshots.
@@ -102,7 +108,9 @@ Also, this is a conversation of what happened during that time. Unfortunately th
 >
 > 02:59 PMTo [Ears] IM SORRY DUDE
 
-And yeah that was it. I miss my friend and I missed the lostwave watchers more than the other watchers. I wish I can see you one more time. I want to go back to that time now because I miss everyone. 
+And yeah that was it. I miss my friend and I missed the lostwave watchers more than the other watchers. I wish I can see you one more time. I want to go back to that time now because I miss everyone.
+
+After confessing my goated friend began to make fun of me (not in a mean way, but like, making sure i never forgot the fanfic) and made a skin on pony town about BEATBOY and got people to say "Remember when he called you bboy obsessed"?????
 
 Now you can read the horribly made fanfic on the other file in the repository.
 
