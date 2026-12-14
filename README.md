@@ -9,10 +9,14 @@ The thing is, my secret was not related to lostwave hoaxers or controversial fig
 
 IT WAS A FANFIC. THAT I KEPT TO MYSELF. But first, let's add some context before you read.
 
-> On 2005, a user named Marek uploaded a 31s snippet of an unidentified song to the Spirit of Radio. For one decade and more than a half, no one was able to trace its origins.
+> During the early/mid 90s a user named Oskar recorded an unidentified song from an Estonian radio station. In the early 2000s he sent 30 seconds of the song to a website run by a person named Marek where people can identify songs.
+>
+> During 2005, Marek uploaded the 30s snippet to the Spirit of Radio. For one decade and more than a half, no one was able to trace its origins. [Here is the link to Marek's repost.](https://spiritofradio.ca/SongComments.asp?SongID=1107)
 >
 > During the 2020s, the song resurfaced again into the now growing lostwave community, where it was reuplaoded by several users. It was called "Try to Smile Again" and was often associated with weirdcore/glaggle images.
 >
+> Because the song was going viral, Oskar became aware of it and posted a [longer snippet](https://www.youtube.com/watch?v=WVLCwrz5d20) of the song to YouTube under the name Johhaidii.
+> 
 > But on February 2024, it was finally identified by lostwave users as "Bravely" by Estonian synthpop duo Beatboy. (Sven and Sulev Lohmus)
 >
 > After finding out about the artist, users began to know more about Beatboy, especially Sven Lohmus, because he was the same man who wrote Rockefeller Street (the viral nightcore song) and many other Eurovision songs for Estonia. 
@@ -21,10 +25,42 @@ When Bravely was found, users used an image of a younger Sven Lohmus in the earl
 
 However, lostwavers were freaks back in the day (This was before "Ulterior Motives" was solved btw) and began to do hear me outs on him for his voice and how he looked, simping for him. And unfortunately, I became a victim of that and thought he was cute too.
 
+The biggest freaks were under the comments section of Sven's other song B.Boy Rap and r/lostwavecirclejerk. Here are some screenshots.
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2012.00.57%E2%80%AFPM.png" alt="Alt text" width="400">
+  <br>
+  <em>I agree with them ngl</em>
+</p>
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2012.01.18%E2%80%AFPM.png" alt="Alt text" width="400">
+  <br>
+  <em>THIS POST WAS MADE BEFORE THE EKT SOLVE AND PREDICTED IT LMAO</em>
+</p>
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2012.00.17%E2%80%AFPM.png" alt="Alt text" width="400">
+  <br>
+  <em>im actually a girl but if i was a guy id be gay af</em>
+</p>
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2011.59.59%E2%80%AFAM.png" alt="Alt text" width="400">
+  <br>
+  <em>this too</em>
+</p>
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2011.59.39%E2%80%AFAM.png" alt="Alt text" width="400">
+  <br>
+  <em>OMG THIS POST</em>
+</p>
+
 So in early May 2024 (after EKT was found) I had the guts to write a fanfic about him and recorded myself reading it but never showed anyone or even uploaded anywhere.
 
 
-Time skip to Feb/March 2025. I made friends with one person in the lostwave community who I made an entire fandom and became famous with which he was technically mentioned when I was talked to because I literally found the male version of myself but he was cooler lol. (Actually he was Afro-Latino and jewish and im Filipino lol)
+Time skip to Feb/March 2025. I made friends with one person in the lostwave community who I made an entire fandom and became famous with which he was technically mentioned when I was talked to because I literally found the male version of myself but he was cooler lol.
 
 This was when the watchers kicked in. One day I was asked this: 
 <p align="center">
@@ -49,7 +85,7 @@ gimmicks i got after that
   <em>someone sent the top one which based on another FANFIC THAT WAS NOT LOSTWAVE RELATED but what someone said for the other fanfic AND ALSO I DO NOT WANT TO TALK ABOUT</em>
 </p>
 
-also, this is a conversation of what happened after that
+Also, this is a conversation of what happened during that time. Unfortunately the original screenshot is lost, but however, it was copied and pasted. If you don't know about Pony Town, you can copy and paste the chat logs.
 > 02:57 PMTo [Ears] IM GENUINELY SO TERRIFIED I DONT KNOW HOW THEY FOUND OUT ABOUT THAT
 > 
 > 02:57 PMTo [Ears] I LITERALLY NEVER TOLD ANYONE IN THE LOSTWAVE COMMUNITY EVER
@@ -66,4 +102,8 @@ also, this is a conversation of what happened after that
 >
 > 02:59 PMTo [Ears] IM SORRY DUDE
 
-And yeah that was it. I miss my friend and I missed the lostwave watchers more than the other watchers. I wish I can see you one more time. I want to go back to that time now because I miss everyone. Now you can read the horribly made fanfic on the other file in the repository.
+And yeah that was it. I miss my friend and I missed the lostwave watchers more than the other watchers. I wish I can see you one more time. I want to go back to that time now because I miss everyone. 
+
+Now you can read the horribly made fanfic on the other file in the repository.
+
+https://github.com/ForksTwo/a-bravely-night-with-the-beatboy/blob/main/THE%20ACTUAL%20FANFIC.md
