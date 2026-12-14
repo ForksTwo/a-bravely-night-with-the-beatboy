@@ -24,11 +24,46 @@ However, lostwavers were freaks back in the day (This was before "Ulterior Motiv
 So in early May 2024 (after EKT was found) I had the guts to write a fanfic about him and recorded myself reading it but never showed anyone or even uploaded anywhere.
 
 
-Time skip to Feb/March 2025. I made friends with one person in the lostwave community who I made an entire fandom and became famous with which he was technically mentioned when I was talked to because I literally found the male version of myself but he was cooler lol. (Actually he was Latino and im Filipino lol)
+Time skip to Feb/March 2025. I made friends with one person in the lostwave community who I made an entire fandom and became famous with which he was technically mentioned when I was talked to because I literally found the male version of myself but he was cooler lol. (Actually he was Afro-Latino and jewish and im Filipino lol)
 
 This was when the watchers kicked in. One day I was asked this: 
-"Aren't you that person who made that unpublished Beatboy fanfic and became a downright simp for him?"
+<p align="center">
+  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-14%20at%2011.25.55%E2%80%AFPM.png" alt="Alt text" width="400">
+  <br>
+  <em>THIS IS THE EXACT GIMMICK I STILL HAVE IT OMG</em>
+</p>
 
 I DONT KNOW HOW THE HELL THEY FOUND THAT OUT I GENUINELY KEPT IT AS A SECRET. I got so scared. I wanted to say something quick so I confessed everything through a [google doc](https://gdoc.pub/doc/e/2PACX-1vTncZ01sPlK1DronoVgAVroWupBhZdgi1_UyWlzKS-z1FLgddmX02RYpag1_SxkQ82h8yLzoejfaXkI). I thought they'd find more about me more. So glad i did that. [Eventually I uploaded the video to youtube in april 2025 as it was unlisted and made it public the next month.](https://www.youtube.com/watch?v=GNrmXP46tps)
+
+gimmicks i got after that
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-14%20at%2011.26.13%E2%80%AFPM.png" alt="Alt text" width="400">
+  <br>
+  <em>IF THIS ALL HAPPENED IN 2024 EVERYONE FROM THE LOSTWAVE COMMUNITY WOULD KILL ME</em>
+</p>
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-14%20at%2011.26.38%E2%80%AFPM.png" alt="Alt text" width="400">
+  <br>
+  <em>someone sent the top one which based on another FANFIC THAT WAS NOT LOSTWAVE RELATED but what someone said for the other fanfic AND ALSO I DO NOT WANT TO TALK ABOUT</em>
+</p>
+
+also, this is a conversation of what happened after that
+> 02:57 PMTo [Ears] IM GENUINELY SO TERRIFIED I DONT KNOW HOW THEY FOUND OUT ABOUT THAT
+> 
+> 02:57 PMTo [Ears] I LITERALLY NEVER TOLD ANYONE IN THE LOSTWAVE COMMUNITY EVER
+> 
+> 02:57 PMTo [Ears] IM SCARED
+> 
+> 02:58 PM[Ears] whispers: It's only going to get worse, ForksTwo. They think they can just grab your attention by trying to mimic me.
+>
+> 02:58 PM[Ears] whispers: I know that it's the oldest trick in the book. Perhaps you might've revealed little information last year. From what I can theorize, those people are likely people you have met before in the Lostwave community.
+> 
+> 02:58 PM[Ears] whispers: Remember that it is my theory though.
+>
+> 02:58 PMTo [Ears] BRO I DO NOT WANT THEM TO GET YOU NEXT I HAVE TO DO SOMETHING
+>
+> 02:59 PMTo [Ears] IM SORRY DUDE
 
 And yeah that was it. I miss my friend and I missed the lostwave watchers more than the other watchers. I wish I can see you one more time. I want to go back to that time now because I miss everyone. Now you can read the horribly made fanfic on the other file in the repository.
