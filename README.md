@@ -65,6 +65,13 @@ The biggest freaks were under the comments section of Sven's other song B.Boy Ra
 
 So in early May 2024 (after EKT was found) I had the guts to write a fanfic about him and recorded myself reading it but never showed anyone or even uploaded anywhere.
 
+**Just so you know, I am not an AO3 user. I wrote all up in the notes app and pasted it onto a Wattpad draft. I even made a cover for it but at least they didn't figure this out.**
+
+<p align="center">
+  <img src="https://forkstwo.neocities.org/ANWTB%20HIGHER%20RESOLUTION.png" alt="Alt text" width="400">
+  <br>
+  <em>THIS IS SO EMBARRASSING STOP</em>
+</p>
 
 Time skip to Feb/March 2025. I made friends with one person in the lostwave community who I made an entire fandom and became famous with which he was technically mentioned when I was talked to because I literally found the male version of myself but he was cooler lol.
 
