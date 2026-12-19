@@ -34,31 +34,31 @@ However, lostwavers were freaks back in the day (This was before "Ulterior Motiv
 The biggest freaks were under the comments section of Sven's other song B.Boy Rap and r/lostwavecirclejerk. Here are some screenshots.
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2012.00.57%E2%80%AFPM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-15%20at%2012.00.57%E2%80%AFPM.png" alt="Alt text" width="400">
   <br>
   <em>I agree with them ngl</em>
 </p>
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2012.01.18%E2%80%AFPM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-15%20at%2012.01.18%E2%80%AFPM.png" alt="Alt text" width="400">
   <br>
   <em>THIS POST WAS MADE BEFORE THE EKT SOLVE AND PREDICTED IT LMAO</em>
 </p>
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2012.00.17%E2%80%AFPM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-15%20at%2012.00.17%E2%80%AFPM.png" alt="Alt text" width="400">
   <br>
-  <em>im actually a girl but if i was a guy id be gay af</em>
+  <em>if i was a man id be gay af. but im a girl so time to get death threats for being straight.</em>
 </p>
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2011.59.59%E2%80%AFAM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-15%20at%2011.59.59%E2%80%AFAM.png" alt="Alt text" width="400">
   <br>
   <em>this too</em>
 </p>
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2011.59.39%E2%80%AFAM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-15%20at%2011.59.39%E2%80%AFAM.png" alt="Alt text" width="400">
   <br>
   <em>OMG THIS POST</em>
 </p>
@@ -68,7 +68,7 @@ So in early May 2024 (after EKT was found) I had the guts to write a fanfic abou
 **Just so you know, I am not an AO3 user. I wrote all up in the notes app and pasted it onto a Wattpad draft. I even made a cover for it but at least they didn't figure this out.**
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/ANWTB%20HIGHER%20RESOLUTION.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/ANWTB%20HIGHER%20RESOLUTION.png" alt="Alt text" width="400">
   <br>
   <em>THIS IS SO EMBARRASSING STOP</em>
 </p>
@@ -77,7 +77,7 @@ Time skip to Feb/March 2025. I made friends with one person in the lostwave comm
 
 This was when the watchers kicked in. One day I was asked this: 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-14%20at%2011.25.55%E2%80%AFPM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-14%20at%2011.25.55%E2%80%AFPM.png" alt="Alt text" width="400">
   <br>
   <em>THIS IS THE EXACT GIMMICK I STILL HAVE IT OMG</em>
 </p>
@@ -87,13 +87,13 @@ I DONT KNOW HOW THE HELL THEY FOUND THAT OUT I GENUINELY KEPT IT AS A SECRET. I 
 gimmicks i got after that
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-14%20at%2011.26.13%E2%80%AFPM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-14%20at%2011.26.13%E2%80%AFPM.png" alt="Alt text" width="400">
   <br>
   <em>IF THIS ALL HAPPENED IN 2024 EVERYONE FROM THE LOSTWAVE COMMUNITY WOULD KILL ME</em>
 </p>
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-14%20at%2011.26.38%E2%80%AFPM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-14%20at%2011.26.38%E2%80%AFPM.png" alt="Alt text" width="400">
   <br>
   <em>someone sent the top one which based on another FANFIC THAT WAS NOT LOSTWAVE RELATED but what someone said for the other fanfic AND ALSO I DO NOT WANT TO TALK ABOUT</em>
 </p>
