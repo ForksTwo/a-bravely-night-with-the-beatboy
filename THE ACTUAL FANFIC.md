@@ -1,13 +1,13 @@
 ### READ THE [README](https://github.com/ForksTwo/a-bravely-night-with-the-beatboy/tree/main) BEFORE READING THIS IF YOU HAVEN'T ALREADY.
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2012.09.04%E2%80%AFAM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-15%20at%2012.09.04%E2%80%AFAM.png" alt="Alt text" width="400">
   <br>
   <em>This is an actual reaction to that video of me reading it I'm dying.</em>
 </p>
 
 <p align="center">
-  <img src="https://forkstwo.neocities.org/Screenshot%202026-12-15%20at%2012.12.50%E2%80%AFAM.png" alt="Alt text" width="400">
+  <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-15%20at%2012.12.50%E2%80%AFAM.png" alt="Alt text" width="400">
   <br>
   <em>What he had to say about this...</em>
 </p>
