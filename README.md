@@ -48,7 +48,7 @@ The biggest freaks were under the comments section of Sven's other song B.Boy Ra
 <p align="center">
   <img src="https://forkstwo.neocities.org/images/Screenshot%202026-12-15%20at%2012.00.17%E2%80%AFPM.png" alt="Alt text" width="400">
   <br>
-  <em>if i was a man id be gay af. but im a girl so time to get death threats for being straight.</em>
+  <em>i dont blame them but im not gay (im a girl) but this is a w</em>
 </p>
 
 <p align="center">
